@@ -4,10 +4,9 @@ import {
 
 export const profile = {
   name: "Harish Dange",
-  roles: ["Cybersecurity Enthusiast", "SOC Analyst", "Incident Analyst", "Frontend Developer"],
+  roles: ["Cybersecurity Intern", "Digital Forensics Learner", "B.Tech CSE Student"],
   tagline:
-    "Passionate about Cybersecurity, Threat Detection, Incident Analysis and Building Secure Web Applications.",
-  // TODO: replace with your real email address
+    "Cybersecurity intern at Cyber Police, Nagpur, building practical experience in case-study handling and digital-evidence workflows.",
   email: "harishdange80@gmail.com",
   linkedin: "https://www.linkedin.com/in/harish-dange-333211350/",
   github: "https://github.com/harishdange80",
@@ -26,27 +25,27 @@ export const navLinks = [
 ];
 
 export const aboutText = [
-  "I'm a B.Tech Computer Science and Engineering student interested in Cybersecurity, SOC Operations, Incident Analysis, Threat Detection and Frontend Development.",
-  "I enjoy understanding how security threats work, analysing incidents to see what happened and why, and building web applications that are designed with security in mind.",
-  "Right now I'm building my foundation in security monitoring and incident response while continuing to grow as a frontend developer.",
+  "I'm a B.Tech Computer Science and Engineering student and cybersecurity intern with Cyber Police, Nagpur.",
+  "My current exposure includes case-study handling and digital-evidence workflows involving write blockers and Cellebrite tools.",
+  "I'm building a foundation in security operations, incident response, threat analysis, and digital forensics.",
 ];
 
 export const aboutFocus = [
-  { icon: Radar, title: "Threat detection", text: "Learning how suspicious activity is spotted and triaged." },
-  { icon: FileSearch, title: "Incident analysis", text: "Practising how to read evidence and trace what happened." },
-  { icon: Shield, title: "Secure web apps", text: "Building interfaces with security as part of the design." },
+  { icon: Radar, title: "Threat detection", text: "Building knowledge of how suspicious activity is spotted and triaged." },
+  { icon: FileSearch, title: "Digital forensics", text: "Learning evidence-handling workflows and documenting case studies." },
+  { icon: Shield, title: "Security operations", text: "Developing a foundation in monitoring and incident response." },
 ];
 
 export const cyberSkills = [
   { icon: Shield, title: "Cybersecurity Fundamentals", text: "Core concepts: the CIA triad, common threats, attacks and defences." },
-  { icon: Radar, title: "SOC Operations Fundamentals", text: "How a Security Operations Center works, its roles and workflows." },
-  { icon: Activity, title: "Security Monitoring", text: "Understanding alerts, events and what normal activity looks like." },
-  { icon: AlertTriangle, title: "Incident Detection and Analysis", text: "Learning to identify, scope and investigate security incidents." },
-  { icon: Bug, title: "Threat Analysis", text: "Studying attacker behaviour, techniques and indicators." },
-  { icon: Search, title: "Vulnerability Assessment Fundamentals", text: "Learning how weaknesses are found, rated and reported." },
-  { icon: Network, title: "Network Security", text: "Protocols, traffic, firewalls and how networks are defended." },
-  { icon: FileSearch, title: "Log Analysis Fundamentals", text: "Reading system and network logs to find useful signals." },
-  { icon: LifeBuoy, title: "Security Incident Response Fundamentals", text: "The stages of response: contain, eradicate, recover, review." },
+  { icon: Radar, title: "SOC Operations Fundamentals", text: "Learning security operations roles, alert triage, and workflows." },
+  { icon: Activity, title: "Security Monitoring", text: "Understanding alerts, events, and what normal activity looks like." },
+  { icon: AlertTriangle, title: "Incident Analysis", text: "Building skills to identify, scope, and document incidents." },
+  { icon: Bug, title: "Threat Analysis", text: "Studying attacker behaviour, techniques, and indicators." },
+  { icon: Search, title: "Vulnerability Assessment Fundamentals", text: "Learning how weaknesses are found, rated, and reported." },
+  { icon: Network, title: "Network Security", text: "Protocols, traffic, firewalls, and network defence concepts." },
+  { icon: FileSearch, title: "Digital Forensics", text: "Case-study handling and exposure to digital-evidence workflows." },
+  { icon: LifeBuoy, title: "Incident Response Fundamentals", text: "Learning the stages of response: contain, eradicate, recover, review." },
 ];
 
 export const techSkills = [
@@ -58,27 +57,30 @@ export const techSkills = [
 
 export const projects = [
   {
-    title: "VoteX – Secure Voting System with Face Recognition",
-    role: "Frontend Developer",
+    title: "VoteX – Educational Voting App Prototype",
+    role: "Student project",
     tech: ["HTML5", "CSS3", "JavaScript", "Bootstrap 5", "Flask", "SQLite"],
-    features: ["Voter registration and login", "Voting dashboard", "Webcam face capture", "Secure voting workflow"],
-    github: null, // add the repository URL here when it is public, e.g. "https://github.com/harishdange80/votex"
-  },
-  {
-    title: "SecureXon – AI Powered Cybersecurity Platform",
-    role: "Frontend Developer",
-    tech: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Flask (Jinja2)"],
-    features: ["Web security toolkit", "Security dashboard", "Scanning interface", "Responsive UI and dynamic interactions"],
-    github: null, // add the repository URL here when it is public
+    features: [
+      "Voter registration and login workflow",
+      "Webcam face-capture flow for learning purposes",
+      "Educational prototype only; not suitable for real elections",
+    ],
+    github: "https://github.com/harishdange80/votex",
   },
 ];
 
 export const experience = [
   {
+    company: "Cyber Police, Nagpur",
+    position: "Cybersecurity Intern (Paid Internship)",
+    duration: "October – Present",
+    text: "Handling case studies and gaining exposure to digital-evidence workflows, write blockers, and Cellebrite tools.",
+  },
+  {
     company: "Brainwave Matrix Solutions",
     position: "Web Development Intern",
     duration: "February 2025 – March 2025",
-    text: "Frontend web development internship.",
+    text: "Completed a frontend web-development internship.",
   },
 ];
 
@@ -96,5 +98,3 @@ export const certifications = [
   { title: "Full Stack Web Development", issuer: "Apna College" },
   { title: "Java with DSA", issuer: "Apna College" },
 ];
-
-
