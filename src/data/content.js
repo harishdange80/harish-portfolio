@@ -57,6 +57,17 @@ export const techSkills = [
 
 export const projects = [
   {
+    title: "SecureXon – AI-Powered Cybersecurity Toolkit",
+    role: "Final Year Project · Frontend Developer",
+    tech: ["Python", "Flask", "JavaScript", "HTML5", "CSS3", "SQLite", "Google Gemini API"],
+    features: [
+      "Cybersecurity toolkit for reconnaissance and vulnerability assessment, including DNS lookup, port scanning, security-header checks, and technology fingerprinting",
+      "AI-powered SOC Analyst that summarizes scan findings and provides remediation guidance",
+      "Secure user authentication, scan history, and downloadable PDF/JSON reports",
+    ],
+    github: "https://github.com/harishdange80/Final-Year-Project/tree/main/SecureXon",
+  },
+  {
     title: "VoteX – Educational Voting App Prototype",
     role: "Student project",
     tech: ["HTML5", "CSS3", "JavaScript", "Bootstrap 5", "Flask", "SQLite"],
